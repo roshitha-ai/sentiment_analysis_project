@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Analyzer</title>
+</head>
+<body style="text-align:center; margin-top:50px;">
+
+    <h2>Sentiment Analysis</h2>
+
+    <form action="/predict" method="post">
+        <input type="text" name="tweet" placeholder="Enter tweet" required>
+        <br><br>
+        <button type="submit">Analyze</button>
+    </form>
+
+    {% if prediction %}
+        <h3>{{ prediction }}</h3>
+    {% endif %}
+
+</body>
+</html>
